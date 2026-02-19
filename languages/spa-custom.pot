@@ -1,0 +1,531 @@
+# SPA Custom Theme Translation Template
+# Copyright (C) 2024 SPA Custom Team
+# This file is distributed under the GPL v2 or later.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: SPA Custom 1.0.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2024-01-01 00:00+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: functions.php
+msgid "Primary Menu"
+msgstr ""
+
+#: functions.php
+msgid "Footer Menu"
+msgstr ""
+
+#: header.php
+msgid "Toggle Menu"
+msgstr ""
+
+#: header.php
+msgid "Primary Navigation"
+msgstr ""
+
+#: footer.php
+msgid "&copy; %s SPA Custom. All rights reserved."
+msgstr ""
+
+#: footer.php
+msgid "Footer Navigation"
+msgstr ""
+
+#: footer.php
+msgid "Back to top"
+msgstr ""
+
+#: sections/hero.php
+msgid "We Build Digital Experiences"
+msgstr ""
+
+#: sections/hero.php
+msgid "Modern solutions for modern businesses. We craft performant websites and applications that drive growth."
+msgstr ""
+
+#: sections/hero.php
+msgid "Get Started"
+msgstr ""
+
+#: sections/hero.php
+msgid "Learn More"
+msgstr ""
+
+#: sections/services.php
+msgid "Our Services"
+msgstr ""
+
+#: sections/services.php
+msgid "Comprehensive digital solutions tailored to your business needs."
+msgstr ""
+
+#: sections/services.php
+msgid "Web Development"
+msgstr ""
+
+#: sections/services.php
+msgid "Custom websites built with modern technologies, optimized for speed and user experience."
+msgstr ""
+
+#: sections/services.php
+msgid "Mobile Apps"
+msgstr ""
+
+#: sections/services.php
+msgid "Native and cross-platform mobile applications that deliver seamless experiences."
+msgstr ""
+
+#: sections/services.php
+msgid "Cloud Solutions"
+msgstr ""
+
+#: sections/services.php
+msgid "Scalable cloud infrastructure and deployment strategies for your applications."
+msgstr ""
+
+#: sections/services.php
+msgid "SEO & Performance"
+msgstr ""
+
+#: sections/services.php
+msgid "Search engine optimization and performance tuning to maximize your online presence."
+msgstr ""
+
+#: sections/about.php
+msgid "About Us"
+msgstr ""
+
+#: sections/about.php
+msgid "About Our Company"
+msgstr ""
+
+#: sections/about.php
+msgid "About our company"
+msgstr ""
+
+#: sections/about.php
+msgid "We are a team of passionate developers, designers, and strategists dedicated to helping businesses thrive in the digital world."
+msgstr ""
+
+#: sections/about.php
+msgid "With over a decade of experience, we have delivered hundreds of successful projects across industries. Our approach combines cutting-edge technology with user-centered design to create solutions that truly make a difference."
+msgstr ""
+
+#: sections/about.php
+msgid "10+ Years of Experience"
+msgstr ""
+
+#: sections/about.php
+msgid "200+ Projects Delivered"
+msgstr ""
+
+#: sections/about.php
+msgid "50+ Happy Clients"
+msgstr ""
+
+#: sections/about.php
+msgid "Award-Winning Team"
+msgstr ""
+
+#: sections/about.php
+msgid "Get in Touch"
+msgstr ""
+
+#: sections/stats.php
+msgid "Projects Completed"
+msgstr ""
+
+#: sections/stats.php
+msgid "Happy Clients"
+msgstr ""
+
+#: sections/stats.php
+msgid "Team Members"
+msgstr ""
+
+#: sections/stats.php
+msgid "Years Experience"
+msgstr ""
+
+#: sections/testimonials.php
+msgid "What Our Clients Say"
+msgstr ""
+
+#: sections/testimonials.php
+msgid "Trusted by businesses around the world."
+msgstr ""
+
+#: sections/testimonials.php
+msgid "Working with this team was an incredible experience. They delivered a world-class website that exceeded all our expectations."
+msgstr ""
+
+#: sections/testimonials.php
+msgid "CEO, TechStart Inc."
+msgstr ""
+
+#: sections/testimonials.php
+msgid "Their attention to detail and commitment to performance is unmatched. Our site loads faster than ever and conversions have doubled."
+msgstr ""
+
+#: sections/testimonials.php
+msgid "Marketing Director, GrowthLab"
+msgstr ""
+
+#: sections/testimonials.php
+msgid "Professional, responsive, and highly skilled. They transformed our outdated platform into a modern, user-friendly application."
+msgstr ""
+
+#: sections/testimonials.php
+msgid "CTO, DataFlow Systems"
+msgstr ""
+
+#: sections/testimonials.php
+msgid "The best investment we made for our business. The results speak for themselves — 300% increase in online engagement."
+msgstr ""
+
+#: sections/testimonials.php
+msgid "Founder, CreativeHub"
+msgstr ""
+
+#: sections/team.php
+msgid "Meet Our Team"
+msgstr ""
+
+#: sections/team.php
+msgid "Talented professionals dedicated to your success."
+msgstr ""
+
+#: sections/team.php
+msgid "Lead Developer"
+msgstr ""
+
+#: sections/team.php
+msgid "Full-stack developer with 12 years of experience in web technologies."
+msgstr ""
+
+#: sections/team.php
+msgid "UX Designer"
+msgstr ""
+
+#: sections/team.php
+msgid "Passionate about creating intuitive and beautiful user experiences."
+msgstr ""
+
+#: sections/team.php
+msgid "Project Manager"
+msgstr ""
+
+#: sections/team.php
+msgid "Keeps projects on track and ensures client satisfaction at every step."
+msgstr ""
+
+#: sections/team.php
+msgid "DevOps Engineer"
+msgstr ""
+
+#: sections/team.php
+msgid "Infrastructure specialist ensuring maximum uptime and performance."
+msgstr ""
+
+#: sections/cta.php
+msgid "Ready to Start Your Project?"
+msgstr ""
+
+#: sections/cta.php
+msgid "Let's work together to bring your ideas to life. Get a free consultation today."
+msgstr ""
+
+#: sections/cta.php
+msgid "Contact Us"
+msgstr ""
+
+#: sections/cta.php
+msgid "View Services"
+msgstr ""
+
+#: sections/contact.php
+msgid "Get in Touch"
+msgstr ""
+
+#: sections/contact.php
+msgid "Have a project in mind? We'd love to hear from you."
+msgstr ""
+
+#: sections/contact.php
+msgid "Address"
+msgstr ""
+
+#: sections/contact.php
+msgid "Email"
+msgstr ""
+
+#: sections/contact.php
+msgid "Phone"
+msgstr ""
+
+#: sections/contact.php
+msgid "Full Name"
+msgstr ""
+
+#: sections/contact.php
+msgid "Your name"
+msgstr ""
+
+#: sections/contact.php
+msgid "Email Address"
+msgstr ""
+
+#: sections/contact.php
+msgid "your@email.com"
+msgstr ""
+
+#: sections/contact.php
+msgid "Subject"
+msgstr ""
+
+#: sections/contact.php
+msgid "How can we help?"
+msgstr ""
+
+#: sections/contact.php
+msgid "Message"
+msgstr ""
+
+#: sections/contact.php
+msgid "Tell us about your project..."
+msgstr ""
+
+#: sections/contact.php
+msgid "Send Message"
+msgstr ""
+
+#: index.php
+msgid "Latest Posts"
+msgstr ""
+
+#: index.php archive.php search.php
+msgid "Read More"
+msgstr ""
+
+#: index.php archive.php search.php
+msgid "Nothing Found"
+msgstr ""
+
+#: index.php
+msgid "It seems we can't find what you're looking for."
+msgstr ""
+
+#: archive.php
+msgid "No posts match your criteria."
+msgstr ""
+
+#: search.php
+msgid "Search Results for: %s"
+msgstr ""
+
+#: search.php
+msgid "Sorry, nothing matched your search terms. Please try different keywords."
+msgstr ""
+
+#: 404.php
+msgid "Page Not Found"
+msgstr ""
+
+#: 404.php
+msgid "The page you are looking for might have been removed, had its name changed, or is temporarily unavailable."
+msgstr ""
+
+#: 404.php
+msgid "Back to Homepage"
+msgstr ""
+
+#: 404.php
+msgid "Or try searching:"
+msgstr ""
+
+#: comments.php
+msgid "%d Comment"
+msgid_plural "%d Comments"
+msgstr[0] ""
+msgstr[1] ""
+
+#: comments.php
+msgid "Leave a Comment"
+msgstr ""
+
+#: comments.php
+msgid "Post Comment"
+msgstr ""
+
+#: inc/template-tags.php
+msgid "by"
+msgstr ""
+
+#: inc/template-tags.php
+msgid "&larr; Previous"
+msgstr ""
+
+#: inc/template-tags.php
+msgid "Next &rarr;"
+msgstr ""
+
+#: inc/hooks.php
+msgid "Hero Banner"
+msgstr ""
+
+#: inc/hooks.php
+msgid "Services"
+msgstr ""
+
+#: inc/hooks.php
+msgid "About Us"
+msgstr ""
+
+#: inc/hooks.php
+msgid "Statistics"
+msgstr ""
+
+#: inc/hooks.php
+msgid "Testimonials"
+msgstr ""
+
+#: inc/hooks.php
+msgid "Our Team"
+msgstr ""
+
+#: inc/hooks.php
+msgid "Call to Action"
+msgstr ""
+
+#: inc/hooks.php
+msgid "Contact"
+msgstr ""
+
+#: inc/customizer.php
+msgid "SPA Custom Options"
+msgstr ""
+
+#: inc/customizer.php
+msgid "Header & Navigation"
+msgstr ""
+
+#: inc/customizer.php
+msgid "Enable Sticky Header"
+msgstr ""
+
+#: inc/customizer.php
+msgid "Transparent Header on Homepage"
+msgstr ""
+
+#: inc/customizer.php
+msgid "Theme Colors"
+msgstr ""
+
+#: inc/customizer.php
+msgid "Primary Color"
+msgstr ""
+
+#: inc/customizer.php
+msgid "Secondary Color"
+msgstr ""
+
+#: inc/customizer.php
+msgid "Accent Color"
+msgstr ""
+
+#: inc/customizer.php
+msgid "Text Color"
+msgstr ""
+
+#: inc/customizer.php
+msgid "Background Color"
+msgstr ""
+
+#: inc/customizer.php
+msgid "Homepage Sections"
+msgstr ""
+
+#: inc/customizer.php
+msgid "Toggle homepage sections on or off."
+msgstr ""
+
+#: inc/customizer.php
+msgid "Show %s Section"
+msgstr ""
+
+#: inc/customizer.php
+msgid "Hero Section"
+msgstr ""
+
+#: inc/customizer.php
+msgid "Hero Title"
+msgstr ""
+
+#: inc/customizer.php
+msgid "Hero Subtitle"
+msgstr ""
+
+#: inc/customizer.php
+msgid "CTA Button Text"
+msgstr ""
+
+#: inc/customizer.php
+msgid "CTA Button URL"
+msgstr ""
+
+#: inc/customizer.php
+msgid "Hero Background Image"
+msgstr ""
+
+#: inc/customizer.php
+msgid "Footer Settings"
+msgstr ""
+
+#: inc/customizer.php
+msgid "Footer Widget Columns"
+msgstr ""
+
+#: inc/customizer.php
+msgid "Copyright Text"
+msgstr ""
+
+#: inc/customizer.php
+msgid "Footer Background Color"
+msgstr ""
+
+#: inc/customizer.php
+msgid "Social Media"
+msgstr ""
+
+#: inc/customizer.php
+msgid "%s URL"
+msgstr ""
+
+#: inc/widgets.php
+msgid "Footer Column %d"
+msgstr ""
+
+#: inc/widgets.php
+msgid "Footer widget area column %d."
+msgstr ""
+
+#: inc/widgets.php
+msgid "Sidebar"
+msgstr ""
+
+#: inc/widgets.php
+msgid "Main sidebar widget area."
+msgstr ""
+
+#: page.php
+msgid "Pages:"
+msgstr ""

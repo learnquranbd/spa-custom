@@ -1,0 +1,398 @@
+# French Translation for SPA Custom Theme
+# Copyright (C) 2024 SPA Custom Team
+# This file is distributed under the GPL v2 or later.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: SPA Custom 1.0.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2024-01-01 00:00+0000\n"
+"PO-Revision-Date: 2024-01-01 00:00+0000\n"
+"Last-Translator: SPA Custom Team\n"
+"Language-Team: French\n"
+"Language: fr_FR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+msgid "Primary Menu"
+msgstr "Menu Principal"
+
+msgid "Footer Menu"
+msgstr "Menu Pied de Page"
+
+msgid "Toggle Menu"
+msgstr "Basculer le Menu"
+
+msgid "Primary Navigation"
+msgstr "Navigation Principale"
+
+msgid "&copy; %s SPA Custom. All rights reserved."
+msgstr "&copy; %s SPA Custom. Tous droits réservés."
+
+msgid "Footer Navigation"
+msgstr "Navigation Pied de Page"
+
+msgid "Back to top"
+msgstr "Retour en haut"
+
+msgid "We Build Digital Experiences"
+msgstr "Nous Créons des Expériences Numériques"
+
+msgid "Modern solutions for modern businesses. We craft performant websites and applications that drive growth."
+msgstr "Des solutions modernes pour des entreprises modernes. Nous concevons des sites web et applications performants qui stimulent la croissance."
+
+msgid "Get Started"
+msgstr "Commencer"
+
+msgid "Learn More"
+msgstr "En Savoir Plus"
+
+msgid "Our Services"
+msgstr "Nos Services"
+
+msgid "Comprehensive digital solutions tailored to your business needs."
+msgstr "Des solutions numériques complètes adaptées aux besoins de votre entreprise."
+
+msgid "Web Development"
+msgstr "Développement Web"
+
+msgid "Custom websites built with modern technologies, optimized for speed and user experience."
+msgstr "Sites web sur mesure développés avec des technologies modernes, optimisés pour la vitesse et l'expérience utilisateur."
+
+msgid "Mobile Apps"
+msgstr "Applications Mobiles"
+
+msgid "Native and cross-platform mobile applications that deliver seamless experiences."
+msgstr "Applications mobiles natives et multiplateformes qui offrent des expériences fluides."
+
+msgid "Cloud Solutions"
+msgstr "Solutions Cloud"
+
+msgid "Scalable cloud infrastructure and deployment strategies for your applications."
+msgstr "Infrastructure cloud évolutive et stratégies de déploiement pour vos applications."
+
+msgid "SEO & Performance"
+msgstr "SEO & Performance"
+
+msgid "Search engine optimization and performance tuning to maximize your online presence."
+msgstr "Optimisation pour les moteurs de recherche et ajustement des performances pour maximiser votre présence en ligne."
+
+msgid "About Us"
+msgstr "À Propos"
+
+msgid "About Our Company"
+msgstr "À Propos de Notre Entreprise"
+
+msgid "About our company"
+msgstr "À propos de notre entreprise"
+
+msgid "We are a team of passionate developers, designers, and strategists dedicated to helping businesses thrive in the digital world."
+msgstr "Nous sommes une équipe de développeurs, designers et stratèges passionnés, dédiés à aider les entreprises à prospérer dans le monde numérique."
+
+msgid "With over a decade of experience, we have delivered hundreds of successful projects across industries. Our approach combines cutting-edge technology with user-centered design to create solutions that truly make a difference."
+msgstr "Avec plus d'une décennie d'expérience, nous avons livré des centaines de projets réussis dans divers secteurs. Notre approche combine technologie de pointe et design centré sur l'utilisateur pour créer des solutions qui font vraiment la différence."
+
+msgid "10+ Years of Experience"
+msgstr "10+ Années d'Expérience"
+
+msgid "200+ Projects Delivered"
+msgstr "200+ Projets Livrés"
+
+msgid "50+ Happy Clients"
+msgstr "50+ Clients Satisfaits"
+
+msgid "Award-Winning Team"
+msgstr "Équipe Primée"
+
+msgid "Get in Touch"
+msgstr "Contactez-Nous"
+
+msgid "Projects Completed"
+msgstr "Projets Réalisés"
+
+msgid "Happy Clients"
+msgstr "Clients Satisfaits"
+
+msgid "Team Members"
+msgstr "Membres de l'Équipe"
+
+msgid "Years Experience"
+msgstr "Années d'Expérience"
+
+msgid "What Our Clients Say"
+msgstr "Ce Que Disent Nos Clients"
+
+msgid "Trusted by businesses around the world."
+msgstr "La confiance des entreprises du monde entier."
+
+msgid "Working with this team was an incredible experience. They delivered a world-class website that exceeded all our expectations."
+msgstr "Travailler avec cette équipe a été une expérience incroyable. Ils ont livré un site web de classe mondiale qui a dépassé toutes nos attentes."
+
+msgid "CEO, TechStart Inc."
+msgstr "PDG, TechStart Inc."
+
+msgid "Their attention to detail and commitment to performance is unmatched. Our site loads faster than ever and conversions have doubled."
+msgstr "Leur souci du détail et leur engagement envers la performance sont inégalés. Notre site se charge plus vite que jamais et les conversions ont doublé."
+
+msgid "Marketing Director, GrowthLab"
+msgstr "Directeur Marketing, GrowthLab"
+
+msgid "Professional, responsive, and highly skilled. They transformed our outdated platform into a modern, user-friendly application."
+msgstr "Professionnels, réactifs et hautement qualifiés. Ils ont transformé notre plateforme obsolète en une application moderne et conviviale."
+
+msgid "CTO, DataFlow Systems"
+msgstr "CTO, DataFlow Systems"
+
+msgid "The best investment we made for our business. The results speak for themselves — 300% increase in online engagement."
+msgstr "Le meilleur investissement que nous avons fait pour notre entreprise. Les résultats parlent d'eux-mêmes — 300% d'augmentation de l'engagement en ligne."
+
+msgid "Founder, CreativeHub"
+msgstr "Fondateur, CreativeHub"
+
+msgid "Meet Our Team"
+msgstr "Rencontrez Notre Équipe"
+
+msgid "Talented professionals dedicated to your success."
+msgstr "Des professionnels talentueux dédiés à votre succès."
+
+msgid "Lead Developer"
+msgstr "Développeur Principal"
+
+msgid "Full-stack developer with 12 years of experience in web technologies."
+msgstr "Développeur full-stack avec 12 ans d'expérience dans les technologies web."
+
+msgid "UX Designer"
+msgstr "Designer UX"
+
+msgid "Passionate about creating intuitive and beautiful user experiences."
+msgstr "Passionné par la création d'expériences utilisateur intuitives et élégantes."
+
+msgid "Project Manager"
+msgstr "Chef de Projet"
+
+msgid "Keeps projects on track and ensures client satisfaction at every step."
+msgstr "Maintient les projets sur la bonne voie et assure la satisfaction client à chaque étape."
+
+msgid "DevOps Engineer"
+msgstr "Ingénieur DevOps"
+
+msgid "Infrastructure specialist ensuring maximum uptime and performance."
+msgstr "Spécialiste infrastructure garantissant un temps de disponibilité et des performances maximales."
+
+msgid "Ready to Start Your Project?"
+msgstr "Prêt à Démarrer Votre Projet ?"
+
+msgid "Let's work together to bring your ideas to life. Get a free consultation today."
+msgstr "Travaillons ensemble pour donner vie à vos idées. Obtenez une consultation gratuite aujourd'hui."
+
+msgid "Contact Us"
+msgstr "Contactez-Nous"
+
+msgid "View Services"
+msgstr "Voir les Services"
+
+msgid "Have a project in mind? We'd love to hear from you."
+msgstr "Vous avez un projet en tête ? Nous serions ravis de vous entendre."
+
+msgid "Address"
+msgstr "Adresse"
+
+msgid "Email"
+msgstr "Courriel"
+
+msgid "Phone"
+msgstr "Téléphone"
+
+msgid "Full Name"
+msgstr "Nom Complet"
+
+msgid "Your name"
+msgstr "Votre nom"
+
+msgid "Email Address"
+msgstr "Adresse Courriel"
+
+msgid "your@email.com"
+msgstr "votre@courriel.com"
+
+msgid "Subject"
+msgstr "Sujet"
+
+msgid "How can we help?"
+msgstr "Comment pouvons-nous vous aider ?"
+
+msgid "Message"
+msgstr "Message"
+
+msgid "Tell us about your project..."
+msgstr "Parlez-nous de votre projet..."
+
+msgid "Send Message"
+msgstr "Envoyer le Message"
+
+msgid "Latest Posts"
+msgstr "Derniers Articles"
+
+msgid "Read More"
+msgstr "Lire la Suite"
+
+msgid "Nothing Found"
+msgstr "Rien Trouvé"
+
+msgid "It seems we can't find what you're looking for."
+msgstr "Il semble que nous ne trouvons pas ce que vous cherchez."
+
+msgid "No posts match your criteria."
+msgstr "Aucun article ne correspond à vos critères."
+
+msgid "Search Results for: %s"
+msgstr "Résultats de recherche pour : %s"
+
+msgid "Sorry, nothing matched your search terms. Please try different keywords."
+msgstr "Désolé, aucun résultat ne correspond à vos termes de recherche. Veuillez essayer d'autres mots-clés."
+
+msgid "Page Not Found"
+msgstr "Page Non Trouvée"
+
+msgid "The page you are looking for might have been removed, had its name changed, or is temporarily unavailable."
+msgstr "La page que vous recherchez a peut-être été supprimée, renommée ou est temporairement indisponible."
+
+msgid "Back to Homepage"
+msgstr "Retour à l'Accueil"
+
+msgid "Or try searching:"
+msgstr "Ou essayez de chercher :"
+
+#: comments.php
+msgid "%d Comment"
+msgid_plural "%d Comments"
+msgstr[0] "%d Commentaire"
+msgstr[1] "%d Commentaires"
+
+msgid "Leave a Comment"
+msgstr "Laisser un Commentaire"
+
+msgid "Post Comment"
+msgstr "Publier le Commentaire"
+
+msgid "by"
+msgstr "par"
+
+msgid "&larr; Previous"
+msgstr "&larr; Précédent"
+
+msgid "Next &rarr;"
+msgstr "Suivant &rarr;"
+
+msgid "Hero Banner"
+msgstr "Bannière Héro"
+
+msgid "Services"
+msgstr "Services"
+
+msgid "Statistics"
+msgstr "Statistiques"
+
+msgid "Testimonials"
+msgstr "Témoignages"
+
+msgid "Our Team"
+msgstr "Notre Équipe"
+
+msgid "Call to Action"
+msgstr "Appel à l'Action"
+
+msgid "Contact"
+msgstr "Contact"
+
+msgid "SPA Custom Options"
+msgstr "Options SPA Custom"
+
+msgid "Header & Navigation"
+msgstr "En-tête & Navigation"
+
+msgid "Enable Sticky Header"
+msgstr "Activer l'En-tête Fixe"
+
+msgid "Transparent Header on Homepage"
+msgstr "En-tête Transparent sur la Page d'Accueil"
+
+msgid "Theme Colors"
+msgstr "Couleurs du Thème"
+
+msgid "Primary Color"
+msgstr "Couleur Principale"
+
+msgid "Secondary Color"
+msgstr "Couleur Secondaire"
+
+msgid "Accent Color"
+msgstr "Couleur d'Accent"
+
+msgid "Text Color"
+msgstr "Couleur du Texte"
+
+msgid "Background Color"
+msgstr "Couleur de Fond"
+
+msgid "Homepage Sections"
+msgstr "Sections de la Page d'Accueil"
+
+msgid "Toggle homepage sections on or off."
+msgstr "Activer ou désactiver les sections de la page d'accueil."
+
+msgid "Show %s Section"
+msgstr "Afficher la Section %s"
+
+msgid "Hero Section"
+msgstr "Section Héro"
+
+msgid "Hero Title"
+msgstr "Titre Héro"
+
+msgid "Hero Subtitle"
+msgstr "Sous-titre Héro"
+
+msgid "CTA Button Text"
+msgstr "Texte du Bouton CTA"
+
+msgid "CTA Button URL"
+msgstr "URL du Bouton CTA"
+
+msgid "Hero Background Image"
+msgstr "Image de Fond Héro"
+
+msgid "Footer Settings"
+msgstr "Paramètres du Pied de Page"
+
+msgid "Footer Widget Columns"
+msgstr "Colonnes de Widgets Pied de Page"
+
+msgid "Copyright Text"
+msgstr "Texte de Copyright"
+
+msgid "Footer Background Color"
+msgstr "Couleur de Fond du Pied de Page"
+
+msgid "Social Media"
+msgstr "Réseaux Sociaux"
+
+msgid "%s URL"
+msgstr "URL %s"
+
+msgid "Footer Column %d"
+msgstr "Colonne Pied de Page %d"
+
+msgid "Footer widget area column %d."
+msgstr "Zone de widget colonne %d du pied de page."
+
+msgid "Sidebar"
+msgstr "Barre Latérale"
+
+msgid "Main sidebar widget area."
+msgstr "Zone de widget de la barre latérale principale."
+
+msgid "Pages:"
+msgstr "Pages :"

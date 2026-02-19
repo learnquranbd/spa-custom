@@ -1,0 +1,591 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0"
+    xmlns:excerpt="http://wordpress.org/export/1.2/excerpt/"
+    xmlns:content="http://purl.org/rss/1.0/modules/content/"
+    xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:wp="http://wordpress.org/export/1.2/"
+>
+<channel>
+    <title>SPA Custom Demo</title>
+    <link>http://localhost</link>
+    <description>Demo content for SPA Custom WordPress Theme</description>
+    <pubDate>Thu, 01 Jan 2024 00:00:00 +0000</pubDate>
+    <language>en-US</language>
+    <wp:wxr_version>1.2</wp:wxr_version>
+    <wp:base_site_url>http://localhost</wp:base_site_url>
+    <wp:base_blog_url>http://localhost</wp:base_blog_url>
+
+    <!-- Author -->
+    <wp:author>
+        <wp:author_id>1</wp:author_id>
+        <wp:author_login><![CDATA[admin]]></wp:author_login>
+        <wp:author_email><![CDATA[admin@example.com]]></wp:author_email>
+        <wp:author_display_name><![CDATA[Admin]]></wp:author_display_name>
+    </wp:author>
+
+    <!-- Categories -->
+    <wp:category>
+        <wp:term_id>1</wp:term_id>
+        <wp:category_nicename><![CDATA[business]]></wp:category_nicename>
+        <wp:category_parent></wp:category_parent>
+        <wp:cat_name><![CDATA[Business]]></wp:cat_name>
+    </wp:category>
+    <wp:category>
+        <wp:term_id>2</wp:term_id>
+        <wp:category_nicename><![CDATA[technology]]></wp:category_nicename>
+        <wp:category_parent></wp:category_parent>
+        <wp:cat_name><![CDATA[Technology]]></wp:cat_name>
+    </wp:category>
+    <wp:category>
+        <wp:term_id>3</wp:term_id>
+        <wp:category_nicename><![CDATA[design]]></wp:category_nicename>
+        <wp:category_parent></wp:category_parent>
+        <wp:cat_name><![CDATA[Design]]></wp:cat_name>
+    </wp:category>
+    <wp:category>
+        <wp:term_id>4</wp:term_id>
+        <wp:category_nicename><![CDATA[marketing]]></wp:category_nicename>
+        <wp:category_parent></wp:category_parent>
+        <wp:cat_name><![CDATA[Marketing]]></wp:cat_name>
+    </wp:category>
+
+    <!-- Tags -->
+    <wp:tag>
+        <wp:term_id>10</wp:term_id>
+        <wp:tag_slug><![CDATA[web-development]]></wp:tag_slug>
+        <wp:tag_name><![CDATA[Web Development]]></wp:tag_name>
+    </wp:tag>
+    <wp:tag>
+        <wp:term_id>11</wp:term_id>
+        <wp:tag_slug><![CDATA[performance]]></wp:tag_slug>
+        <wp:tag_name><![CDATA[Performance]]></wp:tag_name>
+    </wp:tag>
+    <wp:tag>
+        <wp:term_id>12</wp:term_id>
+        <wp:tag_slug><![CDATA[ux-design]]></wp:tag_slug>
+        <wp:tag_name><![CDATA[UX Design]]></wp:tag_name>
+    </wp:tag>
+    <wp:tag>
+        <wp:term_id>13</wp:term_id>
+        <wp:tag_slug><![CDATA[seo]]></wp:tag_slug>
+        <wp:tag_name><![CDATA[SEO]]></wp:tag_name>
+    </wp:tag>
+
+    <!-- ======================== -->
+    <!-- PAGES                    -->
+    <!-- ======================== -->
+
+    <!-- Home Page -->
+    <item>
+        <title>Home</title>
+        <link>http://localhost/home/</link>
+        <pubDate>Mon, 01 Jan 2024 00:00:00 +0000</pubDate>
+        <dc:creator><![CDATA[admin]]></dc:creator>
+        <content:encoded><![CDATA[Welcome to SPA Custom. This is the homepage — sections are rendered dynamically by the theme.]]></content:encoded>
+        <wp:post_id>10</wp:post_id>
+        <wp:post_date><![CDATA[2024-01-01 00:00:00]]></wp:post_date>
+        <wp:post_type><![CDATA[page]]></wp:post_type>
+        <wp:status><![CDATA[publish]]></wp:status>
+        <wp:post_name><![CDATA[home]]></wp:post_name>
+        <wp:menu_order>0</wp:menu_order>
+        <wp:post_parent>0</wp:post_parent>
+    </item>
+
+    <!-- About Page -->
+    <item>
+        <title>About</title>
+        <link>http://localhost/about/</link>
+        <pubDate>Mon, 01 Jan 2024 00:00:00 +0000</pubDate>
+        <dc:creator><![CDATA[admin]]></dc:creator>
+        <content:encoded><![CDATA[
+<h2>Our Story</h2>
+<p>Founded in 2014, SPA Custom started with a simple mission: to help businesses establish a powerful online presence. Over the years, we have grown from a small team of three into a full-service digital agency serving clients across the globe.</p>
+
+<h2>Our Mission</h2>
+<p>We believe that every business deserves a website that not only looks great but performs exceptionally. Our mission is to bridge the gap between stunning design and technical excellence, creating digital experiences that drive real business results.</p>
+
+<h2>What Sets Us Apart</h2>
+<p>We combine deep technical expertise with creative thinking. Our team stays at the forefront of web technologies, ensuring that every project we deliver leverages the latest advancements in performance, accessibility, and user experience.</p>
+
+<ul>
+<li><strong>Performance First:</strong> Every line of code is optimized for speed.</li>
+<li><strong>User-Centered Design:</strong> We design with your customers in mind.</li>
+<li><strong>Transparent Process:</strong> Regular updates and open communication.</li>
+<li><strong>Long-Term Partnership:</strong> We grow with your business.</li>
+</ul>
+        ]]></content:encoded>
+        <wp:post_id>11</wp:post_id>
+        <wp:post_date><![CDATA[2024-01-01 01:00:00]]></wp:post_date>
+        <wp:post_type><![CDATA[page]]></wp:post_type>
+        <wp:status><![CDATA[publish]]></wp:status>
+        <wp:post_name><![CDATA[about]]></wp:post_name>
+        <wp:menu_order>1</wp:menu_order>
+        <wp:post_parent>0</wp:post_parent>
+    </item>
+
+    <!-- Services Page -->
+    <item>
+        <title>Services</title>
+        <link>http://localhost/services/</link>
+        <pubDate>Mon, 01 Jan 2024 00:00:00 +0000</pubDate>
+        <dc:creator><![CDATA[admin]]></dc:creator>
+        <content:encoded><![CDATA[
+<h2>What We Do</h2>
+<p>We offer a comprehensive suite of digital services designed to help your business thrive online.</p>
+
+<h3>Web Development</h3>
+<p>From simple landing pages to complex web applications, we build fast, secure, and scalable websites using modern technologies like WordPress, React, and Node.js. Every project is optimized for performance scoring 90+ on Lighthouse.</p>
+
+<h3>Mobile App Development</h3>
+<p>We create native and cross-platform mobile applications that provide seamless experiences on iOS and Android. Our apps are built with performance and usability as top priorities.</p>
+
+<h3>UI/UX Design</h3>
+<p>Our design process is rooted in user research and data-driven decision making. We create interfaces that are not just beautiful but intuitive and accessible to all users.</p>
+
+<h3>Cloud &amp; DevOps</h3>
+<p>We help businesses migrate to the cloud, set up CI/CD pipelines, and implement infrastructure as code. Our solutions ensure maximum uptime, security, and scalability.</p>
+
+<h3>SEO &amp; Digital Marketing</h3>
+<p>Increase your online visibility with our data-driven SEO and digital marketing strategies. We focus on sustainable growth through organic search, content marketing, and performance optimization.</p>
+        ]]></content:encoded>
+        <wp:post_id>12</wp:post_id>
+        <wp:post_date><![CDATA[2024-01-01 02:00:00]]></wp:post_date>
+        <wp:post_type><![CDATA[page]]></wp:post_type>
+        <wp:status><![CDATA[publish]]></wp:status>
+        <wp:post_name><![CDATA[services]]></wp:post_name>
+        <wp:menu_order>2</wp:menu_order>
+        <wp:post_parent>0</wp:post_parent>
+    </item>
+
+    <!-- Blog Page -->
+    <item>
+        <title>Blog</title>
+        <link>http://localhost/blog/</link>
+        <pubDate>Mon, 01 Jan 2024 00:00:00 +0000</pubDate>
+        <dc:creator><![CDATA[admin]]></dc:creator>
+        <content:encoded><![CDATA[]]></content:encoded>
+        <wp:post_id>13</wp:post_id>
+        <wp:post_date><![CDATA[2024-01-01 03:00:00]]></wp:post_date>
+        <wp:post_type><![CDATA[page]]></wp:post_type>
+        <wp:status><![CDATA[publish]]></wp:status>
+        <wp:post_name><![CDATA[blog]]></wp:post_name>
+        <wp:menu_order>3</wp:menu_order>
+        <wp:post_parent>0</wp:post_parent>
+    </item>
+
+    <!-- Contact Page -->
+    <item>
+        <title>Contact</title>
+        <link>http://localhost/contact/</link>
+        <pubDate>Mon, 01 Jan 2024 00:00:00 +0000</pubDate>
+        <dc:creator><![CDATA[admin]]></dc:creator>
+        <content:encoded><![CDATA[
+<h2>Get in Touch</h2>
+<p>We'd love to hear about your project. Whether you have a question about our services, pricing, or anything else, our team is ready to answer all your questions.</p>
+
+<h3>Office Hours</h3>
+<p>Monday - Friday: 9:00 AM - 6:00 PM<br>
+Saturday: 10:00 AM - 2:00 PM<br>
+Sunday: Closed</p>
+
+<h3>Location</h3>
+<p>123 Business Street, Suite 100<br>
+City, State 12345<br>
+United States</p>
+
+<h3>Contact Information</h3>
+<p>Email: hello@example.com<br>
+Phone: +1 (555) 123-4567</p>
+        ]]></content:encoded>
+        <wp:post_id>14</wp:post_id>
+        <wp:post_date><![CDATA[2024-01-01 04:00:00]]></wp:post_date>
+        <wp:post_type><![CDATA[page]]></wp:post_type>
+        <wp:status><![CDATA[publish]]></wp:status>
+        <wp:post_name><![CDATA[contact]]></wp:post_name>
+        <wp:menu_order>4</wp:menu_order>
+        <wp:post_parent>0</wp:post_parent>
+    </item>
+
+    <!-- ======================== -->
+    <!-- BLOG POSTS               -->
+    <!-- ======================== -->
+
+    <item>
+        <title>10 Web Performance Tips That Will Transform Your Site Speed</title>
+        <link>http://localhost/10-web-performance-tips/</link>
+        <pubDate>Mon, 15 Jan 2024 09:00:00 +0000</pubDate>
+        <dc:creator><![CDATA[admin]]></dc:creator>
+        <content:encoded><![CDATA[
+<p>Site speed is no longer just a nice-to-have — it's a critical factor in user experience, SEO rankings, and conversion rates. Here are 10 actionable tips to dramatically improve your website's performance.</p>
+
+<h2>1. Optimize Your Images</h2>
+<p>Images typically account for 50-80% of a page's total weight. Use modern formats like WebP and AVIF, implement lazy loading, and serve responsive images with the srcset attribute.</p>
+
+<h2>2. Minimize HTTP Requests</h2>
+<p>Every resource your page loads requires an HTTP request. Reduce the number of requests by combining CSS and JavaScript files, using CSS sprites, and inlining critical resources.</p>
+
+<h2>3. Enable Browser Caching</h2>
+<p>Set appropriate cache headers for your static assets. This allows returning visitors to load your site much faster since resources are served from their local cache.</p>
+
+<h2>4. Use a Content Delivery Network (CDN)</h2>
+<p>CDNs distribute your content across global edge servers, reducing latency by serving assets from locations closest to your users.</p>
+
+<h2>5. Minify and Compress</h2>
+<p>Minify your HTML, CSS, and JavaScript to remove unnecessary characters. Enable Gzip or Brotli compression on your server to further reduce file sizes.</p>
+
+<h2>6. Defer Non-Critical JavaScript</h2>
+<p>Use the defer or async attributes on script tags that aren't needed for initial page rendering. This prevents JavaScript from blocking the DOM construction.</p>
+
+<h2>7. Optimize Web Fonts</h2>
+<p>Web fonts can significantly impact load times. Use font-display: swap, subset your fonts, and consider using system font stacks for body text.</p>
+
+<h2>8. Implement Critical CSS</h2>
+<p>Extract and inline the CSS needed for above-the-fold content. This allows the browser to render the visible portion of your page immediately.</p>
+
+<h2>9. Reduce Server Response Time</h2>
+<p>Optimize your server configuration, use efficient database queries, and implement server-side caching. Aim for a Time to First Byte (TTFB) under 200ms.</p>
+
+<h2>10. Monitor and Measure</h2>
+<p>Use tools like Lighthouse, WebPageTest, and Core Web Vitals to regularly monitor your site's performance. Set performance budgets and track progress over time.</p>
+
+<p>By implementing these tips, you can significantly improve your site's loading speed, leading to better user experience and higher search engine rankings.</p>
+        ]]></content:encoded>
+        <wp:post_id>20</wp:post_id>
+        <wp:post_date><![CDATA[2024-01-15 09:00:00]]></wp:post_date>
+        <wp:post_type><![CDATA[post]]></wp:post_type>
+        <wp:status><![CDATA[publish]]></wp:status>
+        <wp:post_name><![CDATA[10-web-performance-tips]]></wp:post_name>
+        <category domain="category" nicename="technology"><![CDATA[Technology]]></category>
+        <category domain="post_tag" nicename="performance"><![CDATA[Performance]]></category>
+        <category domain="post_tag" nicename="web-development"><![CDATA[Web Development]]></category>
+    </item>
+
+    <item>
+        <title>The Future of Single Page Applications in 2024</title>
+        <link>http://localhost/future-of-spa-2024/</link>
+        <pubDate>Wed, 24 Jan 2024 10:00:00 +0000</pubDate>
+        <dc:creator><![CDATA[admin]]></dc:creator>
+        <content:encoded><![CDATA[
+<p>Single Page Applications have evolved dramatically over the past few years. With the emergence of tools like HTMX, the landscape is shifting toward simpler, more performant approaches to building interactive web applications.</p>
+
+<h2>The Rise of Hypermedia-Driven Applications</h2>
+<p>HTMX and similar libraries are challenging the assumption that you need a heavy JavaScript framework to build dynamic web applications. By leveraging HTML over the wire, these tools offer a compelling alternative that reduces complexity and improves performance.</p>
+
+<h2>Server-Side Rendering Makes a Comeback</h2>
+<p>Frameworks like Next.js, Nuxt, and SvelteKit have brought server-side rendering back to the forefront. The benefits are clear: better SEO, faster initial load times, and improved accessibility.</p>
+
+<h2>Progressive Enhancement</h2>
+<p>The best modern SPAs are built with progressive enhancement in mind. They work without JavaScript and become enhanced when it loads, providing a reliable experience for all users regardless of their connection speed or device capabilities.</p>
+
+<h2>What This Means for Developers</h2>
+<p>The SPA landscape in 2024 is about choosing the right tool for the job. Sometimes a full React application is warranted; other times, a sprinkle of HTMX can achieve the same result with a fraction of the complexity.</p>
+        ]]></content:encoded>
+        <wp:post_id>21</wp:post_id>
+        <wp:post_date><![CDATA[2024-01-24 10:00:00]]></wp:post_date>
+        <wp:post_type><![CDATA[post]]></wp:post_type>
+        <wp:status><![CDATA[publish]]></wp:status>
+        <wp:post_name><![CDATA[future-of-spa-2024]]></wp:post_name>
+        <category domain="category" nicename="technology"><![CDATA[Technology]]></category>
+        <category domain="post_tag" nicename="web-development"><![CDATA[Web Development]]></category>
+    </item>
+
+    <item>
+        <title>Why User Experience Design Matters More Than Ever</title>
+        <link>http://localhost/ux-design-matters/</link>
+        <pubDate>Thu, 01 Feb 2024 11:00:00 +0000</pubDate>
+        <dc:creator><![CDATA[admin]]></dc:creator>
+        <content:encoded><![CDATA[
+<p>In an increasingly digital world, user experience design has become one of the most critical factors in determining whether a product succeeds or fails. Here's why UX matters more than ever.</p>
+
+<h2>The Business Impact of Good UX</h2>
+<p>Studies consistently show that investing in UX delivers significant ROI. For every dollar invested in UX, companies see a return of $100 — a staggering 9,900% ROI. Good UX reduces development costs, increases customer satisfaction, and drives revenue.</p>
+
+<h2>Mobile-First Is Now Mobile-Only for Many Users</h2>
+<p>With over 60% of web traffic coming from mobile devices, designing for mobile isn't optional — it's essential. A responsive, touch-friendly interface isn't a luxury; it's the baseline expectation.</p>
+
+<h2>Accessibility Is a Requirement</h2>
+<p>Accessible design isn't just ethically right — it's increasingly a legal requirement. Beyond compliance, accessible design benefits all users. Captions help people in noisy environments, high contrast benefits users in bright sunlight, and clear navigation helps everyone.</p>
+
+<h2>The Connection Between UX and SEO</h2>
+<p>Google's Core Web Vitals directly tie user experience metrics to search rankings. Sites that load fast, respond quickly to interactions, and maintain visual stability rank higher in search results.</p>
+        ]]></content:encoded>
+        <wp:post_id>22</wp:post_id>
+        <wp:post_date><![CDATA[2024-02-01 11:00:00]]></wp:post_date>
+        <wp:post_type><![CDATA[post]]></wp:post_type>
+        <wp:status><![CDATA[publish]]></wp:status>
+        <wp:post_name><![CDATA[ux-design-matters]]></wp:post_name>
+        <category domain="category" nicename="design"><![CDATA[Design]]></category>
+        <category domain="post_tag" nicename="ux-design"><![CDATA[UX Design]]></category>
+    </item>
+
+    <item>
+        <title>Building a Successful Digital Marketing Strategy</title>
+        <link>http://localhost/digital-marketing-strategy/</link>
+        <pubDate>Mon, 12 Feb 2024 08:00:00 +0000</pubDate>
+        <dc:creator><![CDATA[admin]]></dc:creator>
+        <content:encoded><![CDATA[
+<p>A strong digital marketing strategy is the backbone of online business success. Whether you're a startup or an established enterprise, having a clear plan for reaching and engaging your audience is essential.</p>
+
+<h2>Define Your Goals</h2>
+<p>Before diving into tactics, establish clear, measurable goals. Are you looking to increase brand awareness, generate leads, drive sales, or build a community? Your goals will shape every decision in your strategy.</p>
+
+<h2>Know Your Audience</h2>
+<p>Create detailed buyer personas based on real data. Understand your audience's pain points, preferences, and behavior patterns. Use analytics tools and customer surveys to gather insights.</p>
+
+<h2>Content Is Still King</h2>
+<p>High-quality, relevant content remains the foundation of digital marketing. Create a content calendar that addresses your audience's needs at every stage of the buyer's journey — from awareness to decision.</p>
+
+<h2>Measure and Iterate</h2>
+<p>Use analytics to track your performance against KPIs. A/B test your campaigns, analyze the data, and continuously refine your approach. The best strategies evolve based on real-world results.</p>
+        ]]></content:encoded>
+        <wp:post_id>23</wp:post_id>
+        <wp:post_date><![CDATA[2024-02-12 08:00:00]]></wp:post_date>
+        <wp:post_type><![CDATA[post]]></wp:post_type>
+        <wp:status><![CDATA[publish]]></wp:status>
+        <wp:post_name><![CDATA[digital-marketing-strategy]]></wp:post_name>
+        <category domain="category" nicename="marketing"><![CDATA[Marketing]]></category>
+        <category domain="post_tag" nicename="seo"><![CDATA[SEO]]></category>
+    </item>
+
+    <item>
+        <title>Cloud Migration: A Step-by-Step Guide for Businesses</title>
+        <link>http://localhost/cloud-migration-guide/</link>
+        <pubDate>Thu, 22 Feb 2024 14:00:00 +0000</pubDate>
+        <dc:creator><![CDATA[admin]]></dc:creator>
+        <content:encoded><![CDATA[
+<p>Moving your infrastructure to the cloud is one of the most impactful decisions a business can make. This guide walks you through the process step by step.</p>
+
+<h2>Assessment Phase</h2>
+<p>Start by auditing your current infrastructure. Identify which applications and workloads are candidates for migration. Consider factors like data sensitivity, compliance requirements, and interdependencies between systems.</p>
+
+<h2>Choosing the Right Cloud Provider</h2>
+<p>AWS, Azure, and Google Cloud each have strengths. AWS offers the broadest service catalog, Azure excels in enterprise integration, and Google Cloud leads in data analytics and machine learning. Your choice should align with your specific needs.</p>
+
+<h2>Planning the Migration</h2>
+<p>Develop a detailed migration plan with clear timelines, resource allocation, and risk mitigation strategies. Consider a phased approach — start with non-critical workloads to build confidence and expertise.</p>
+
+<h2>Post-Migration Optimization</h2>
+<p>Migration is just the beginning. Optimize your cloud resources by right-sizing instances, implementing auto-scaling, and using reserved instances for predictable workloads. Monitor costs closely with cloud cost management tools.</p>
+        ]]></content:encoded>
+        <wp:post_id>24</wp:post_id>
+        <wp:post_date><![CDATA[2024-02-22 14:00:00]]></wp:post_date>
+        <wp:post_type><![CDATA[post]]></wp:post_type>
+        <wp:status><![CDATA[publish]]></wp:status>
+        <wp:post_name><![CDATA[cloud-migration-guide]]></wp:post_name>
+        <category domain="category" nicename="technology"><![CDATA[Technology]]></category>
+        <category domain="category" nicename="business"><![CDATA[Business]]></category>
+    </item>
+
+    <item>
+        <title>The Essential Guide to Modern CSS Techniques</title>
+        <link>http://localhost/modern-css-techniques/</link>
+        <pubDate>Fri, 01 Mar 2024 10:00:00 +0000</pubDate>
+        <dc:creator><![CDATA[admin]]></dc:creator>
+        <content:encoded><![CDATA[
+<p>CSS has evolved enormously in recent years. Modern CSS features like custom properties, container queries, and the :has() selector have transformed how we approach styling. Here's your guide to the most impactful modern CSS techniques.</p>
+
+<h2>CSS Custom Properties (Variables)</h2>
+<p>Custom properties enable dynamic theming, reduce repetition, and make your stylesheets more maintainable. Unlike preprocessor variables, they cascade and can be modified at runtime with JavaScript.</p>
+
+<h2>Container Queries</h2>
+<p>Container queries let you style elements based on their parent container's size rather than the viewport. This is a game-changer for building truly responsive components that work in any context.</p>
+
+<h2>CSS Grid and Subgrid</h2>
+<p>CSS Grid has matured into the most powerful layout system available. Subgrid extends this by allowing child elements to participate in their parent's grid, solving alignment challenges that were previously impossible.</p>
+
+<h2>The :has() Selector</h2>
+<p>Often called the "parent selector," :has() allows you to style an element based on its children or subsequent siblings. This opens up styling possibilities that previously required JavaScript.</p>
+
+<h2>View Transitions API</h2>
+<p>The View Transitions API enables smooth, animated transitions between page states. Combined with HTMX or MPA navigations, it creates fluid, app-like experiences with minimal code.</p>
+        ]]></content:encoded>
+        <wp:post_id>25</wp:post_id>
+        <wp:post_date><![CDATA[2024-03-01 10:00:00]]></wp:post_date>
+        <wp:post_type><![CDATA[post]]></wp:post_type>
+        <wp:status><![CDATA[publish]]></wp:status>
+        <wp:post_name><![CDATA[modern-css-techniques]]></wp:post_name>
+        <category domain="category" nicename="technology"><![CDATA[Technology]]></category>
+        <category domain="category" nicename="design"><![CDATA[Design]]></category>
+        <category domain="post_tag" nicename="web-development"><![CDATA[Web Development]]></category>
+    </item>
+
+    <!-- ======================== -->
+    <!-- NAVIGATION MENU          -->
+    <!-- ======================== -->
+
+    <!-- Nav Menu Term -->
+    <wp:term>
+        <wp:term_id>100</wp:term_id>
+        <wp:term_taxonomy><![CDATA[nav_menu]]></wp:term_taxonomy>
+        <wp:term_slug><![CDATA[primary-menu]]></wp:term_slug>
+        <wp:term_name><![CDATA[Primary Menu]]></wp:term_name>
+    </wp:term>
+
+    <!-- Menu Item: Home -->
+    <item>
+        <title>Home</title>
+        <link>http://localhost/home/</link>
+        <pubDate>Mon, 01 Jan 2024 00:00:00 +0000</pubDate>
+        <dc:creator><![CDATA[admin]]></dc:creator>
+        <content:encoded><![CDATA[]]></content:encoded>
+        <wp:post_id>50</wp:post_id>
+        <wp:post_date><![CDATA[2024-01-01 00:00:00]]></wp:post_date>
+        <wp:post_type><![CDATA[nav_menu_item]]></wp:post_type>
+        <wp:status><![CDATA[publish]]></wp:status>
+        <wp:post_name><![CDATA[home]]></wp:post_name>
+        <wp:menu_order>1</wp:menu_order>
+        <wp:post_parent>0</wp:post_parent>
+        <wp:postmeta>
+            <wp:meta_key><![CDATA[_menu_item_type]]></wp:meta_key>
+            <wp:meta_value><![CDATA[post_type]]></wp:meta_value>
+        </wp:postmeta>
+        <wp:postmeta>
+            <wp:meta_key><![CDATA[_menu_item_object]]></wp:meta_key>
+            <wp:meta_value><![CDATA[page]]></wp:meta_value>
+        </wp:postmeta>
+        <wp:postmeta>
+            <wp:meta_key><![CDATA[_menu_item_object_id]]></wp:meta_key>
+            <wp:meta_value><![CDATA[10]]></wp:meta_value>
+        </wp:postmeta>
+        <wp:postmeta>
+            <wp:meta_key><![CDATA[_menu_item_menu_item_parent]]></wp:meta_key>
+            <wp:meta_value><![CDATA[0]]></wp:meta_value>
+        </wp:postmeta>
+        <category domain="nav_menu" nicename="primary-menu"><![CDATA[Primary Menu]]></category>
+    </item>
+
+    <!-- Menu Item: About -->
+    <item>
+        <title>About</title>
+        <link>http://localhost/about/</link>
+        <pubDate>Mon, 01 Jan 2024 00:00:00 +0000</pubDate>
+        <dc:creator><![CDATA[admin]]></dc:creator>
+        <content:encoded><![CDATA[]]></content:encoded>
+        <wp:post_id>51</wp:post_id>
+        <wp:post_date><![CDATA[2024-01-01 00:00:00]]></wp:post_date>
+        <wp:post_type><![CDATA[nav_menu_item]]></wp:post_type>
+        <wp:status><![CDATA[publish]]></wp:status>
+        <wp:post_name><![CDATA[about]]></wp:post_name>
+        <wp:menu_order>2</wp:menu_order>
+        <wp:post_parent>0</wp:post_parent>
+        <wp:postmeta>
+            <wp:meta_key><![CDATA[_menu_item_type]]></wp:meta_key>
+            <wp:meta_value><![CDATA[post_type]]></wp:meta_value>
+        </wp:postmeta>
+        <wp:postmeta>
+            <wp:meta_key><![CDATA[_menu_item_object]]></wp:meta_key>
+            <wp:meta_value><![CDATA[page]]></wp:meta_value>
+        </wp:postmeta>
+        <wp:postmeta>
+            <wp:meta_key><![CDATA[_menu_item_object_id]]></wp:meta_key>
+            <wp:meta_value><![CDATA[11]]></wp:meta_value>
+        </wp:postmeta>
+        <wp:postmeta>
+            <wp:meta_key><![CDATA[_menu_item_menu_item_parent]]></wp:meta_key>
+            <wp:meta_value><![CDATA[0]]></wp:meta_value>
+        </wp:postmeta>
+        <category domain="nav_menu" nicename="primary-menu"><![CDATA[Primary Menu]]></category>
+    </item>
+
+    <!-- Menu Item: Services -->
+    <item>
+        <title>Services</title>
+        <link>http://localhost/services/</link>
+        <pubDate>Mon, 01 Jan 2024 00:00:00 +0000</pubDate>
+        <dc:creator><![CDATA[admin]]></dc:creator>
+        <content:encoded><![CDATA[]]></content:encoded>
+        <wp:post_id>52</wp:post_id>
+        <wp:post_date><![CDATA[2024-01-01 00:00:00]]></wp:post_date>
+        <wp:post_type><![CDATA[nav_menu_item]]></wp:post_type>
+        <wp:status><![CDATA[publish]]></wp:status>
+        <wp:post_name><![CDATA[services]]></wp:post_name>
+        <wp:menu_order>3</wp:menu_order>
+        <wp:post_parent>0</wp:post_parent>
+        <wp:postmeta>
+            <wp:meta_key><![CDATA[_menu_item_type]]></wp:meta_key>
+            <wp:meta_value><![CDATA[post_type]]></wp:meta_value>
+        </wp:postmeta>
+        <wp:postmeta>
+            <wp:meta_key><![CDATA[_menu_item_object]]></wp:meta_key>
+            <wp:meta_value><![CDATA[page]]></wp:meta_value>
+        </wp:postmeta>
+        <wp:postmeta>
+            <wp:meta_key><![CDATA[_menu_item_object_id]]></wp:meta_key>
+            <wp:meta_value><![CDATA[12]]></wp:meta_value>
+        </wp:postmeta>
+        <wp:postmeta>
+            <wp:meta_key><![CDATA[_menu_item_menu_item_parent]]></wp:meta_key>
+            <wp:meta_value><![CDATA[0]]></wp:meta_value>
+        </wp:postmeta>
+        <category domain="nav_menu" nicename="primary-menu"><![CDATA[Primary Menu]]></category>
+    </item>
+
+    <!-- Menu Item: Blog -->
+    <item>
+        <title>Blog</title>
+        <link>http://localhost/blog/</link>
+        <pubDate>Mon, 01 Jan 2024 00:00:00 +0000</pubDate>
+        <dc:creator><![CDATA[admin]]></dc:creator>
+        <content:encoded><![CDATA[]]></content:encoded>
+        <wp:post_id>53</wp:post_id>
+        <wp:post_date><![CDATA[2024-01-01 00:00:00]]></wp:post_date>
+        <wp:post_type><![CDATA[nav_menu_item]]></wp:post_type>
+        <wp:status><![CDATA[publish]]></wp:status>
+        <wp:post_name><![CDATA[blog]]></wp:post_name>
+        <wp:menu_order>4</wp:menu_order>
+        <wp:post_parent>0</wp:post_parent>
+        <wp:postmeta>
+            <wp:meta_key><![CDATA[_menu_item_type]]></wp:meta_key>
+            <wp:meta_value><![CDATA[post_type]]></wp:meta_value>
+        </wp:postmeta>
+        <wp:postmeta>
+            <wp:meta_key><![CDATA[_menu_item_object]]></wp:meta_key>
+            <wp:meta_value><![CDATA[page]]></wp:meta_value>
+        </wp:postmeta>
+        <wp:postmeta>
+            <wp:meta_key><![CDATA[_menu_item_object_id]]></wp:meta_key>
+            <wp:meta_value><![CDATA[13]]></wp:meta_value>
+        </wp:postmeta>
+        <wp:postmeta>
+            <wp:meta_key><![CDATA[_menu_item_menu_item_parent]]></wp:meta_key>
+            <wp:meta_value><![CDATA[0]]></wp:meta_value>
+        </wp:postmeta>
+        <category domain="nav_menu" nicename="primary-menu"><![CDATA[Primary Menu]]></category>
+    </item>
+
+    <!-- Menu Item: Contact -->
+    <item>
+        <title>Contact</title>
+        <link>http://localhost/contact/</link>
+        <pubDate>Mon, 01 Jan 2024 00:00:00 +0000</pubDate>
+        <dc:creator><![CDATA[admin]]></dc:creator>
+        <content:encoded><![CDATA[]]></content:encoded>
+        <wp:post_id>54</wp:post_id>
+        <wp:post_date><![CDATA[2024-01-01 00:00:00]]></wp:post_date>
+        <wp:post_type><![CDATA[nav_menu_item]]></wp:post_type>
+        <wp:status><![CDATA[publish]]></wp:status>
+        <wp:post_name><![CDATA[contact]]></wp:post_name>
+        <wp:menu_order>5</wp:menu_order>
+        <wp:post_parent>0</wp:post_parent>
+        <wp:postmeta>
+            <wp:meta_key><![CDATA[_menu_item_type]]></wp:meta_key>
+            <wp:meta_value><![CDATA[post_type]]></wp:meta_value>
+        </wp:postmeta>
+        <wp:postmeta>
+            <wp:meta_key><![CDATA[_menu_item_object]]></wp:meta_key>
+            <wp:meta_value><![CDATA[page]]></wp:meta_value>
+        </wp:postmeta>
+        <wp:postmeta>
+            <wp:meta_key><![CDATA[_menu_item_object_id]]></wp:meta_key>
+            <wp:meta_value><![CDATA[14]]></wp:meta_value>
+        </wp:postmeta>
+        <wp:postmeta>
+            <wp:meta_key><![CDATA[_menu_item_menu_item_parent]]></wp:meta_key>
+            <wp:meta_value><![CDATA[0]]></wp:meta_value>
+        </wp:postmeta>
+        <category domain="nav_menu" nicename="primary-menu"><![CDATA[Primary Menu]]></category>
+    </item>
+
+</channel>
+</rss>
